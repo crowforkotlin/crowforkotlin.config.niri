@@ -14,4 +14,5 @@ binds {
   Mod+Shift+B hotkey-overlay-title=null { switch-focus-between-floating-and-tiling; }
   Mod+Z hotkey-overlay-title="收起窗口 Move to Sidebar" { spawn "niri-sidebar" "toggle-window"; }
   Mod+Alt+Z hotkey-overlay-title="展开/收起侧边栏 Toggle Sidebar" { spawn "niri-sidebar" "toggle-visibility";}
+  Mod+Shift+M { spawn "ghostty" "-e" "nvim" "/home/crowf/Documents/txts"; }
 }
