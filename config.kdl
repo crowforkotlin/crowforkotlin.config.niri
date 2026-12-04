@@ -158,8 +158,6 @@ overview {
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
-// This line starts waybar, a commonly used bar for Wayland compositors.
-spawn-at-startup "systemctl" "--user" "start" "linuxqq-clipsync"
 
 environment {
   XDG_CURRENT_DESKTOP "niri"
